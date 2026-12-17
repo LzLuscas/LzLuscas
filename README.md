@@ -2,7 +2,7 @@
 
 **`Desenvolvedor Full Stack`**
 
-Me chamo Lucas de Oliveira e sou natural do Rio de Janeiro. Sou formado em Análise e Desenvolvimento de Sistemas pela UNISUAM, com formação complementar em Desenvolvimento Web Full Stack (Programadores Cariocas) pelo Senac Rio e certificações AWS Cloud Foundations. Atuo como fundador e líder da **[Konbimo](https://konbimo.com)**, startup selecionada pelo **Hub Startup RJ com fomento da FAPERJ**, e também possuo experiência no desenvolvimento de **automações em Python com OCR e IA Generativa (LLMs)** para tratamento de documentos em conformidade com a LGPD.
+Me chamo Lucas de Oliveira e sou natural do Rio de Janeiro. Sou formado em Análise e Desenvolvimento de Sistemas pela UNISUAM, com formação complementar em Desenvolvimento Web Full Stack (Programadores Cariocas) pelo Senac Rio e certificações AWS Cloud Foundations. Atuo como fundador e líder da **[Konbimo](https://konbimo.com)**, startup selecionada pelo **Hub Startup RJ com fomento da FAPERJ**, e também possuo experiência no desenvolvimento de **automações em Python com OCR e IA Generativa (LLMs)** para tratamento de documentos em conformidade com a LGPD. Link para portifólio: https://portifolio-seven-rho-80.vercel.app
 
 <p align="left">
     <a href="https://www.linkedin.com/in/lucas-de-oliveira-b95415219">
