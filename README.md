@@ -206,23 +206,20 @@ Me chamo Lucas de Oliveira e sou natural do Rio de Janeiro. Sou formado em Anál
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/railway/railway-original.svg"
 />
 
-<br/>
+<br clear="left"/>
 <br/>
 
 ### 📊 Estatísticas
 
-<p>
+<p align="left">
   <img
-    align="left"
     alt="GitHub Stats"
-    height="200"
-    style="padding-right: 10px;"
-    src="https://github-readme-stats.vercel.app/api?username=LzLuscas&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
+    height="185"
+    src="https://github-readme-stats.vercel.app/api?username=LzLuscas&show_icons=true&theme=tokyonight&locale=pt-br"
   />
   <img
-    align="left"
     alt="Top Linguagens"
-    height="200"
+    height="185"
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=LzLuscas&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9"
   />
 </p>
