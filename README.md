@@ -171,7 +171,7 @@ Me chamo Lucas de Oliveira e sou natural do Rio de Janeiro. Sou formado em Anál
     title="AWS"
     width="30px"
     style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg"
+    src="https://img.icons8.com/color/48/amazon-web-services.png"
 />
 <img
     align="left"
